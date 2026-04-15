@@ -1,0 +1,70 @@
+.loading {
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    max-width: 400px;
+    background-color: #fafafa;
+    margin: 100px auto;
+    padding: 30px 0;
+    border-radius: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: lightslategray;
+}
+
+.name {
+    font-weight: 700;
+    color: #192a49;
+}
+
+.id {
+    font-size: 13px;
+    color: #666;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.link {
+    display: block;
+    text-decoration: none;
+    padding: 12px 24px;
+    background-color: #d3e2ff;
+    color: #192a49;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 5px;
+    text-align: center;
+    transition: all 0.5s;
+    margin: 10px 0;
+    cursor: pointer;
+}
+
+.link:hover {
+    color: #dde2f1;
+    background-color: #95a6b7;
+}
+
